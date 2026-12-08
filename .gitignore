@@ -12,3 +12,8 @@ runs/rl/*_rerun/
 runs/full/gen_*.jsonl
 runs/full/det_*.jsonl
 runs/log_*.txt
+# 보조 실험의 모델 가중치와 수정 전 채점 결과는 올리지 않는다
+runs/rl/noise_*/models/
+runs/rl/early_*/models/
+runs/rl/transfer_rank/models/
+runs/full/tests_*_v1.jsonl
