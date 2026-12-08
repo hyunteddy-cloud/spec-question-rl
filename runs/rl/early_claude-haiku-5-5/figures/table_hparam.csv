@@ -1,0 +1,5 @@
+algorithm,config,n_seeds,test_return,train_return
+Q-learning,lr=0.002;n_bins=3 (default),5,0.903582±0.007647,0.924921±0.006171
+Expected SARSA,lr=0.002;n_bins=3 (default),5,0.898167±0.012396,0.905353±0.010283
+DQN,lr=0.0003 (default),5,0.902862±0.015307,0.919672±0.017397
+REINFORCE,lr=0.003 (default),5,0.921591±0.011133,0.923740±0.004667

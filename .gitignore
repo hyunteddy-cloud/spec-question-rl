@@ -1,0 +1,14 @@
+# API 키가 든 파일은 절대 올리지 않는다
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/
+runs/smoke/
+runs/rl/quick_*/
+runs/rl/*_rerun/
+*.log
+# LLM 원응답은 용량이 커서 올리지 않는다 (채점 결과와 사례 파일로 RL 실험은 재현된다)
+runs/full/gen_*.jsonl
+runs/full/det_*.jsonl
+runs/log_*.txt

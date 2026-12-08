@@ -1,0 +1,122 @@
+{
+ "instances": "runs/full/instances_qwen.json",
+ "transfer": [],
+ "out": "runs/rl/noise_qwen_0.2",
+ "mode": "c",
+ "algos": "qlearning,esarsa,dqn,reinforce",
+ "c_values": "0.05",
+ "c_main": 0.05,
+ "seeds": 5,
+ "episodes": 20000,
+ "eval_every": 2000,
+ "budget": 3,
+ "user_noise": 0.2,
+ "n_bins": 3,
+ "workers": 11,
+ "quick": false,
+ "defaults": {
+  "qlearning": {
+   "lr": 0.002,
+   "n_bins": 3
+  },
+  "esarsa": {
+   "lr": 0.002,
+   "n_bins": 3
+  },
+  "dqn": {
+   "lr": 0.0003
+  },
+  "reinforce": {
+   "lr": 0.003
+  }
+ },
+ "hparam_grid": {
+  "qlearning": [
+   {
+    "lr": 0.002,
+    "n_bins": 3
+   },
+   {
+    "lr": 0.02,
+    "n_bins": 3
+   },
+   {
+    "lr": 0.1,
+    "n_bins": 3,
+    "lr_decay": false
+   },
+   {
+    "lr": 0.002,
+    "n_bins": 5
+   },
+   {
+    "lr": 0.002,
+    "n_bins": 3,
+    "eps_end": 0.2
+   }
+  ],
+  "esarsa": [
+   {
+    "lr": 0.002,
+    "n_bins": 3
+   },
+   {
+    "lr": 0.02,
+    "n_bins": 3
+   },
+   {
+    "lr": 0.1,
+    "n_bins": 3,
+    "lr_decay": false
+   },
+   {
+    "lr": 0.002,
+    "n_bins": 5
+   },
+   {
+    "lr": 0.002,
+    "n_bins": 3,
+    "eps_end": 0.2
+   }
+  ],
+  "dqn": [
+   {
+    "lr": 0.0001
+   },
+   {
+    "lr": 0.0003
+   },
+   {
+    "lr": 0.001
+   },
+   {
+    "lr": 0.0003,
+    "hidden": 32
+   },
+   {
+    "lr": 0.0003,
+    "target_every": 1000
+   }
+  ],
+  "reinforce": [
+   {
+    "lr": 0.001
+   },
+   {
+    "lr": 0.003
+   },
+   {
+    "lr": 0.01
+   },
+   {
+    "lr": 0.003,
+    "entropy": 0.0
+   },
+   {
+    "lr": 0.003,
+    "batch_episodes": 64
+   }
+  ]
+ },
+ "n_jobs": 25
+}
